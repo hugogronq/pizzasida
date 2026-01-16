@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meny - Pizzeria Bella Napoli</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Importera all CSS från huvudfilen */
+    </style>
+</head>
+<body class="menu-page">
+    <!-- Header med navigation (samma som på startsidan) -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h1>Pizzeria <span>Bella Napoli</span></h1>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="menu.html" class="active">Meny</a></li>
+                    <li><a href="#about">Om oss</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero för meny-sidan -->
+    <section class="hero">
+        <h2>Vår meny</h2>
+        <p>Upptäck vårt utbud av autentiska italienska pizzor, pasta, förrätter och desserter. Allt tillagat med de bästa råvarorna.</p>
+    </section>
+
+    <!-- Huvudinnehåll för meny-sidan -->
+    <main class="container">
+        <!-- Pizza sektion -->
+        <section class="menu-category">
+            <h3>Pizza</h3>
+            <div class="menu-category-items">
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Margherita</h4>
+                        <p>San Marzano-tomater, färsk mozzarella, basilika, extra jungfruolivolja</p>
+                    </div>
+                    <div class="item-price">95 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Marinara</h4>
+                        <p>Tomatsås, vitlök, oregano, extra jungfruolivolja</p>
+                    </div>
+                    <div class="item-price">85 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Quattro Formaggi</h4>
+                        <p>Fyra ostar: mozzarella, gorgonzola, parmesan, pecorino</p>
+                    </div>
+                    <div class="item-price">110 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Diavola</h4>
+                        <p>Tomatsås, mozzarella, picante salami, jalapeño, lök</p>
+                    </div>
+                    <div class="item-price">110 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Capricciosa</h4>
+                        <p>Tomatsås, mozzarella, skinka, champinjoner, kronärtskockor, oliver</p>
+                    </div>
+                    <div class="item-price">115 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Quattro Stagioni</h4>
+                        <p>Tomatsås, mozzarella, skinka, champinjoner, kronärtskockor, oliver, ägg</p>
+                    </div>
+                    <div class="item-price">115 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Prosciutto e Funghi</h4>
+                        <p>Tomatsås, mozzarella, skinka, champinjoner</p>
+                    </div>
+                    <div class="item-price">105 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Calzone</h4>
+                        <p>Inbakad pizza med tomatsås, mozzarella, skinka, champinjoner</p>
+                    </div>
+                    <div class="item-price">110 kr</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Pasta sektion -->
+        <section class="menu-category">
+            <h3>Pasta</h3>
+            <div class="menu-category-items">
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Spaghetti Carbonara</h4>
+                        <p>Spaghetti med ägg, guanciale, pecorino och svartpeppar</p>
+                    </div>
+                    <div class="item-price">125 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Lasagne al Forno</h4>
+                        <p>Hembakad lasagne med köttfärssås och bechamelsås</p>
+                    </div>
+                    <div class="item-price">135 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Penne all'Arrabbiata</h4>
+                        <p>Penne med tomatsås, vitlök, chili och persilja</p>
+                    </div>
+                    <div class="item-price">115 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Tagliatelle al Ragù</h4>
+                        <p>Färsk tagliatelle med klassisk köttfärssås</p>
+                    </div>
+                    <div class="item-price">130 kr</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Förrätter och sallader -->
+        <section class="menu-category">
+            <h3>Förrätter & Sallader</h3>
+            <div class="menu-category-items">
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Bruschetta Classica</h4>
+                        <p>Rostat bröd med tomat, vitlök, basilika och olivolja</p>
+                    </div>
+                    <div class="item-price">65 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Caprese</h4>
+                        <p>Färska tomater, mozzarella di bufala, basilika och olivolja</p>
+                    </div>
+                    <div class="item-price">85 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Insalata Mista</h4>
+                        <p>Blandad sallad med tomater, gurka, paprika och oliver</p>
+                    </div>
+                    <div class="item-price">75 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Antipasto della Casa</h4>
+                        <p>Uppsättning av italienska charkuterier och ostar</p>
+                    </div>
+                    <div class="item-price">125 kr</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Dessert -->
+        <section class="menu-category">
+            <h3>Desserter</h3>
+            <div class="menu-category-items">
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Tiramisù</h4>
+                        <p>Klassisk italiensk dessert med mascarpone, kaffe och kakao</p>
+                    </div>
+                    <div class="item-price">75 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Panna Cotta</h4>
+                        <p>Kokt grädde med vanilj och hallonsås</p>
+                    </div>
+                    <div class="item-price">70 kr</div>
+                </div>
+                
+                <div class="menu-category-item">
+                    <div class="item-name">
+                        <h4>Gelato</h4>
+                        <p>Husets hemgjorda glass - fråga efter dagens smaker</p>
+                    </div>
+                    <div class="item-price">60 kr</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Drycker -->
+        <section class="menu-category">
+            <h3>Drycker</h3>
+            <div class="menu-category-items">
+                <div class="
